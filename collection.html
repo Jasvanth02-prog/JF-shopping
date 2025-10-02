@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JF Shopping</title>
+    <link rel="icon" href="img/jf.jfif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <h1>JF Shopping</h1>
+
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact</a></p>
+        </div>
+
+        <div class="navbar-menu-toggle" onclick="shownavbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+
+    </nav>
+
+    <div class="side-navbar">
+
+
+        <p style="text-align: right;">
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+
+        <div class="side-navbar-links">
+            <p class="side-navbar-link"><a href="index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+        </div>
+    </div>
+
+    <!--product-->
+
+    <div class="product-section">
+        <form class="product-search">
+            <input type="text" id="search" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </form>
+
+        <div class="products" id="products">
+
+            <div class="products-box">
+                <img src="https://picsum.photos/200/200?random=39?fashion">
+                <p>White Shirt</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://picsum.photos/200/200?random=301?fashion">
+                <p>White Pant</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://picsum.photos/200/200?random=302?fashion">
+                <p>White Shoe</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://picsum.photos/200/200?random=303?fashion">
+                <p>White Cap</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://picsum.photos/200/200?random=304?fashion">
+                <p>Black Shirt</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://picsum.photos/200/200?random=305?fashion">
+                <p>Black Pant</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://picsum.photos/200/200?random=306?fashion">
+                <p>Black Glass</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://picsum.photos/200/200?random=307?fashion">
+                <p>Black Cap</p>
+            </div>
+           
+        </div>
+    </div>
+
+    <!--footer-->
+
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="headingtext">JF Shopping</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque, obcaecati?</p>
+                
+                <div class="footer-icon-container">
+                    <i class="fa-brands fa-instagram" style="color: antiquewhite;"></i>
+                    <i class="fa-brands fa-facebook" style="color: antiquewhite;"></i>
+                    <i class="fa-brands fa-twitter" style="color: antiquewhite;"></i>
+                    <i class="fa-brands fa-threads" style="color: antiquewhite;"></i>
+                </div>
+            </div>
+        </div>
+
+        <p>@2024 JFS.com</p>
+    </div>
+
+
+
+    <script src="collection.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
